@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sarkin Mota Autos — King of Cars, Abuja</title>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!--MOBILE NAV OVERLAY-->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" onclick="closeMobileNav()">
+      <i class="fas fa-times"></i>
+    </button>
+    <a href="#fleet" class="nav-page-link" onclick="closeMobileNav()">Fleet</a>
+    <a href="#why" class="nav-page-link" onclick="closeMobileNav()">About</a>
+    <a href="#testimonials" class="nav-page-link" onclick="closeMobileNav()">Reviews</a>
+    <a href="#contact" class="nav-page-link" onclick="closeMobileNav()">Contact</a>
+    <a href="https://wa.me/2348000000000" class="mobile-wa-btn" target="_blank" onclick="closeMobileNav()">
+      <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+    </a>
+  </div>
+
+  <!--NAVIGATION-->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span>SARKIN MOTA</span>
+      <span>King of Cars · Abuja</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#fleet">Fleet</a></li>
+      <li><a href="#why">About</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="location.href='#contact'">Buy a Car</button>
+    <button class="menu-toggle" onclick="openMobileNav()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!--HERO-->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-tag">Est. 2019 · Abuja, Nigeria</div>
+    <div class="hero-content">
+      <h1 class="hero-headline">
+        PREMIUM<br>
+        <span class="gold">MOTORS</span><br>
+        ABUJA
+      </h1>
+      <p class="hero-sub">Where luxury meets the open road. Find your dream car today.</p>
+      <div class="hero-btns">
+        <a href="#fleet" class="btn-gold"><span>🚗 Browse Our Fleet</span></a>
+        <a href="https://wa.me/2348000000000" class="btn-outline" target="_blank">💬 Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Cars Sold</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">6+</div>
+        <div class="stat-label">Years Active</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">36</div>
+        <div class="stat-label">States Delivered</div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!--MARQUEE TICKER-->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <div class="marquee-item">BMW</div>
+      <div class="marquee-item">Mercedes-Benz</div>
+      <div class="marquee-item">Lexus</div>
+      <div class="marquee-item">Toyota</div>
+      <div class="marquee-item">Porsche</div>
+      <div class="marquee-item">Range Rover</div>
+      <div class="marquee-item">Cadillac</div>
+      <div class="marquee-item">Dodge</div>
+      <div class="marquee-item">BMW</div>
+      <div class="marquee-item">Mercedes-Benz</div>
+      <div class="marquee-item">Lexus</div>
+      <div class="marquee-item">Toyota</div>
+      <div class="marquee-item">Porsche</div>
+      <div class="marquee-item">Range Rover</div>
+      <div class="marquee-item">Cadillac</div>
+      <div class="marquee-item">Dodge</div>
+    </div>
+  </div>
+
+  <!--FLEET-->
+  <section id="fleet">
+    <div class="section-eyebrow reveal">Our Collection</div>
+    <h2 class="section-title reveal">THE FLEET</h2>
+    <p class="section-subtitle reveal">Verified, inspected, and ready to drive.</p>
+
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All Cars</button>
+      <button class="filter-btn" data-filter="suv">SUVs</button>
+      <button class="filter-btn" data-filter="sedan">Sedans</button>
+      <button class="filter-btn" data-filter="luxury">Luxury</button>
+      <button class="filter-btn" data-filter="truck">Trucks</button>
+    </div>
+
+    <div class="cars-grid">
+
+      <!-- Card 1: BMW X6M (featured — spans 2 cols) -->
+      <div class="car-card reveal" data-cat="luxury">
+        <div class="car-img-wrap">
+          <span class="car-badge">Featured</span>
+          <img src="BMW X6 M review-8.jpg" alt="BMW X6M" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">Luxury · SUV</div>
+          <div class="car-name">2023 BMW X6M</div>
+          <div class="car-specs">4.4L Twin-Turbo V8 · 8-Speed · 28K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦85,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the BMW X6M" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Mercedes C300 -->
+      <div class="car-card reveal" data-cat="sedan">
+        <div class="car-img-wrap">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=500&q=70&auto=format" alt="Mercedes C300" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">Luxury · Sedan</div>
+          <div class="car-name">2022 Mercedes C300</div>
+          <div class="car-specs">2.0L Turbo · 9-Speed · 30K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦38,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Mercedes C300" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Range Rover -->
+      <div class="car-card reveal" data-cat="suv">
+        <div class="car-img-wrap">
+          <img src="https://images.unsplash.com/photo-1519245659620-e859806a8d3b?w=500&q=70&auto=format" alt="Range Rover Vogue" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">SUV · 4x4</div>
+          <div class="car-name">2021 Range Rover Vogue</div>
+          <div class="car-specs">3.0L Diesel · Automatic · 45K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦72,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Range Rover Vogue" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Lexus ES350 -->
+      <div class="car-card reveal" data-cat="sedan">
+        <div class="car-img-wrap">
+          <span class="car-badge">New Arrival</span>
+          <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=500&q=70&auto=format" alt="Lexus ES350" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">Sedan · Premium</div>
+          <div class="car-name">2023 Lexus ES350</div>
+          <div class="car-specs">3.5L V6 · 8-Speed · 18K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦48,500,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Lexus ES350" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Land Cruiser -->
+      <div class="car-card reveal" data-cat="suv">
+        <div class="car-img-wrap">
+          <img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=500&q=70&auto=format" alt="Toyota Land Cruiser 300" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">SUV · Off-Road</div>
+          <div class="car-name">2022 Land Cruiser 300</div>
+          <div class="car-specs">3.3L Twin-Turbo Diesel · Auto · 22K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦95,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Land Cruiser 300" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: Porsche Cayenne -->
+      <div class="car-card reveal" data-cat="luxury">
+        <div class="car-img-wrap">
+          <span class="car-badge">Hot Deal</span>
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&q=70&auto=format" alt="Porsche Cayenne" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">Luxury · Sport</div>
+          <div class="car-name">2021 Porsche Cayenne</div>
+          <div class="car-specs">3.0L Turbo V6 · 8-Speed · 35K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦68,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Porsche Cayenne" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--WHY US-->
+  <section id="why">
+    <div class="why-grid">
+      <div class="why-left">
+        <div class="section-eyebrow reveal">Why Sarkin Mota</div>
+        <h2 class="section-title reveal">NIGERIA'S<br>KING OF<br>CARS</h2>
+        <p class="reveal">
+          Born in Abuja. Built on trust. Dr. Aliyu Mohammad started with a single car
+          and turned it into Nigeria's most talked-about dealership — one viral video at a time.
+        </p>
+        <div class="why-signature reveal">
+          <div class="why-sig-line"></div>
+          <div class="why-sig-text">— Dr. Aliyu Mohammad, CEO</div>
+        </div>
+      </div>
+      <div class="why-features">
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+          <div>
+            <div class="feature-title">Trusted Dealer</div>
+            <div class="feature-text">Every car fully inspected & certified. No hidden fees. No drama. Pure transparency since 2019.</div>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="fas fa-car-side"></i></div>
+          <div>
+            <div class="feature-title">Premium Selection</div>
+            <div class="feature-text">From sleek sedans to powerful SUVs — our fleet covers every taste and every budget.</div>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+          <div>
+            <div class="feature-title">Nationwide Delivery</div>
+            <div class="feature-text">We deliver to all 36 states. Abuja to Lagos, Kano to Port Harcourt — your car comes to you.</div>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+          <div>
+            <div class="feature-title">Flexible Payment</div>
+            <div class="feature-text">Installment plans from ₦4M. We work with civil servants, executives & everyone in between.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--TESTIMONIALS-->
+  <section id="testimonials">
+    <div class="section-eyebrow reveal" style="justify-content: center;">Client Voices</div>
+    <h2 class="section-title reveal" style="text-align: center;">WHAT THEY SAY</h2>
+    <div class="testimonials-grid">
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"</div>
+        <div class="testi-text">Bought my Mercedes C300 from Sarkin Mota. Smooth process, car exactly as described. My best purchase in years.</div>
+        <div class="testi-name">AHMED B.</div>
+        <div class="testi-role">Civil Servant · Abuja</div>
+      </div>
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"</div>
+        <div class="testi-text">Delivered my Toyota to Kano in 3 days. Communication was excellent throughout. I'll be back for my next upgrade.</div>
+        <div class="testi-name">FATIMA S.</div>
+        <div class="testi-role">Business Owner · Kano</div>
+      </div>
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"</div>
+        <div class="testi-text">Legit the best dealer in Nigeria. Got my Land Cruiser at a fair price. No games, no stories. Just good business.</div>
+        <div class="testi-name">EMEKA O.</div>
+        <div class="testi-role">Corporate Executive · Lagos</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--CONTACT-->
+  <section id="contact">
+    <div class="section-eyebrow reveal">Get In Touch</div>
+    <h2 class="section-title reveal">REACH US</h2>
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <div class="contact-item reveal">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+234 800 000 0000</div>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">info@sarkinmota.com</div>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+          <div>
+            <div class="contact-label">Showroom</div>
+            <div class="contact-value">Abuja, Nigeria (FCT)</div>
+          </div>
+        </div>
+        <div class="reveal" style="padding-top: 10px;">
+          <a href="https://wa.me/2348000000000" class="btn-gold" style="display: inline-flex; align-items: center; gap: 12px;" target="_blank">
+            <span><i class="fab fa-whatsapp" style="font-size: 16px;"></i>&nbsp; Chat on WhatsApp Now</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input class="form-input" id="fname" type="text" placeholder="Your name"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input class="form-input" id="fphone" type="tel" placeholder="+234 __________"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Car of Interest</label>
+          <input class="form-input" id="fcar" type="text" placeholder="e.g. BMW X6, Toyota Camry..."/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Your Message</label>
+          <textarea class="form-textarea" id="fmsg" placeholder="Tell us your budget, preferred specs, delivery location..."></textarea>
+        </div>
+        <button class="btn-submit" id="submitBtn">📩 Send My Enquiry</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!--FOOTER-->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span>SARKIN MOTA</span>
+          <span>King of Cars · Abuja</span>
+        </div>
+        <p>Nigeria's most trusted car dealership. Premium vehicles, transparent pricing, nationwide delivery. Est. 2019.</p>
+        <div class="social-links">
+          <a href="https://x.com/sarkinmota_amf" class="social-link" target="_blank"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://instagram.com/sarkinmota_cars" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Fleet</h4>
+        <ul>
+          <li><a href="#fleet">SUVs</a></li>
+          <li><a href="#fleet">Sedans</a></li>
+          <li><a href="#fleet">Luxury Cars</a></li>
+          <li><a href="#fleet">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#contact">Car Sales</a></li>
+          <li><a href="#contact">Nationwide Delivery</a></li>
+          <li><a href="#contact">Installment Plans</a></li>
+          <li><a href="#contact">Car Swaps & Imports</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why">About Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 <span>Sarkin Mota Autos</span>. All rights reserved.</div>
+      <div class="footer-copy">Built with ♥ in <span>Abuja, Nigeria</span></div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://wa.me/2348000000000" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span>Buy a Car</span>
+  </a>
+<script src="script.js"></script>
+ </body>
+</html>
