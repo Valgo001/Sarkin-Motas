@@ -519,7 +519,7 @@ section { padding: 120px 60px; }
   z-index: 2;
 }
 
-.car-card:first-child { grid-column: span 2; }
+
 
 .car-img-wrap {
   position: relative;
@@ -527,7 +527,7 @@ section { padding: 120px 60px; }
   overflow: hidden;
 }
 
-.car-card:first-child .car-img-wrap { height: 360px; }
+
 
 .car-img-wrap img {
   width: 100%;

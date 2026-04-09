@@ -1,3 +1,4 @@
+ 
  // ── CUSTOM CURSOR (desktop mouse only) ──
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
       const cursor = document.getElementById('cursor');

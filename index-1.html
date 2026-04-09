@@ -5,10 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Sarkin Mota Autos — King of Cars, Abuja</title>
 
+  
+ 
+  <!-- Our Stylesheet -->
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-  <!--MOBILE NAV OVERLAY-->
+
+  <!-- CUSTOM CURSOR (desktop only, hidden on mobile via CSS) -->
+  
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ══════════════════════════════
+       MOBILE NAV OVERLAY
+  ══════════════════════════════ -->
   <div class="mobile-nav" id="mobileNav">
     <button class="mobile-close" onclick="closeMobileNav()">
       <i class="fas fa-times"></i>
@@ -22,7 +32,9 @@
     </a>
   </div>
 
-  <!--NAVIGATION-->
+  <!-- ══════════════════════════════
+       NAVIGATION
+  ══════════════════════════════ -->
   <nav id="navbar">
     <div class="nav-logo">
       <span>SARKIN MOTA</span>
@@ -42,7 +54,9 @@
     </button>
   </nav>
 
-  <!--HERO-->
+  <!-- ══════════════════════════════
+       HERO
+  ══════════════════════════════ -->
   <section id="hero">
     <div class="hero-bg"></div>
     <div class="hero-tag">Est. 2019 · Abuja, Nigeria</div>
@@ -78,7 +92,9 @@
     </div>
   </section>
 
-  <!--MARQUEE TICKER-->
+  <!-- ══════════════════════════════
+       MARQUEE TICKER
+  ══════════════════════════════ -->
   <div class="marquee-wrap">
     <div class="marquee-track">
       <div class="marquee-item">BMW</div>
@@ -88,7 +104,7 @@
       <div class="marquee-item">Porsche</div>
       <div class="marquee-item">Range Rover</div>
       <div class="marquee-item">Cadillac</div>
-      <div class="marquee-item">Dodge</div>
+      <div class="marquee-item">Honda</div>
       <div class="marquee-item">BMW</div>
       <div class="marquee-item">Mercedes-Benz</div>
       <div class="marquee-item">Lexus</div>
@@ -96,11 +112,13 @@
       <div class="marquee-item">Porsche</div>
       <div class="marquee-item">Range Rover</div>
       <div class="marquee-item">Cadillac</div>
-      <div class="marquee-item">Dodge</div>
+      <div class="marquee-item">Honda</div>
     </div>
   </div>
 
-  <!--FLEET-->
+  <!-- ══════════════════════════════
+       FLEET
+  ══════════════════════════════ -->
   <section id="fleet">
     <div class="section-eyebrow reveal">Our Collection</div>
     <h2 class="section-title reveal">THE FLEET</h2>
@@ -117,44 +135,44 @@
     <div class="cars-grid">
 
       <!-- Card 1: BMW X6M (featured — spans 2 cols) -->
-      <div class="car-card reveal" data-cat="luxury">
+      <div class="car-card reveal" data-cat="suv">
         <div class="car-img-wrap">
           <span class="car-badge">Featured</span>
-          <img src="BMW X6 M review-8.jpg" alt="BMW X6M" loading="lazy"/>
+          <img src="X6M competition.webp" alt="BMW X6M" loading="lazy"/>
           <div class="car-overlay"></div>
         </div>
         <div class="car-body">
           <div class="car-category">Luxury · SUV</div>
-          <div class="car-name">2023 BMW X6M</div>
+          <div class="car-name"> BMW X6M 0_x6m_competition</div>
           <div class="car-specs">4.4L Twin-Turbo V8 · 8-Speed · 28K KM</div>
           <div class="car-footer">
-            <div class="car-price">₦85,000,000</div>
+            <div class="car-price"></div>
             <a href="https://wa.me/2348000000000?text=I want to buy the BMW X6M" class="car-btn" target="_blank">Buy This Car</a>
           </div>
         </div>
       </div>
 
-      <!-- Card 2: Mercedes C300 -->
-      <div class="car-card reveal" data-cat="sedan">
+      <!-- Card 2: Cadillac Escalade -->
+      <div class="car-card reveal" data-cat="suv">
         <div class="car-img-wrap">
-          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=500&q=70&auto=format" alt="Mercedes C300" loading="lazy"/>
+          <img src="2025-Cadillac-Escalade.jpg" loading="lazy"/>
           <div class="car-overlay"></div>
         </div>
         <div class="car-body">
-          <div class="car-category">Luxury · Sedan</div>
-          <div class="car-name">2022 Mercedes C300</div>
+          <div class="car-category">Luxury · Suv</div>
+          <div class="car-name">2025-Cadillac-Escalade</div>
           <div class="car-specs">2.0L Turbo · 9-Speed · 30K KM</div>
           <div class="car-footer">
-            <div class="car-price">₦38,000,000</div>
+            <div class="car-price"></div>
             <a href="https://wa.me/2348000000000?text=I want to buy the Mercedes C300" class="car-btn" target="_blank">Buy This Car</a>
           </div>
         </div>
       </div>
 
-      <!-- Card 3: Range Rover -->
+      <!-- Card 3: Ferrari -->
       <div class="car-card reveal" data-cat="suv">
         <div class="car-img-wrap">
-          <img src="https://images.unsplash.com/photo-1519245659620-e859806a8d3b?w=500&q=70&auto=format" alt="Range Rover Vogue" loading="lazy"/>
+          <img src="2024 ferrari-purosangue.jpg" alt="Range Rover Vogue" loading="lazy"/>
           <div class="car-overlay"></div>
         </div>
         <div class="car-body">
@@ -168,11 +186,62 @@
         </div>
       </div>
 
-      <!-- Card 4: Lexus ES350 -->
+      <!-- Card 4: BMW M5 -->
       <div class="car-card reveal" data-cat="sedan">
         <div class="car-img-wrap">
           <span class="car-badge">New Arrival</span>
-          <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=500&q=70&auto=format" alt="Lexus ES350" loading="lazy"/>
+          <img src="2025-bmw-m5.jpg" alt="Lexus ES350" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">Sedan · Premium</div>
+          <div class="car-name">2023 Lexus ES350</div>
+          <div class="car-specs">3.5L V6 · 8-Speed · 18K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦48,500,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Lexus ES350" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+<!-- Card 5: Lexus ES350 -->
+      <div class="car-card reveal" data-cat="sedan">
+        <div class="car-img-wrap">
+          <span class="car-badge">New Arrival</span>
+          <img src="2023-mercedes-amg-c63.jpg" alt="Lexus ES350" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">Sedan · Premium</div>
+          <div class="car-name">2023 Lexus ES350</div>
+          <div class="car-specs">3.5L V6 · 8-Speed · 18K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦48,500,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Lexus ES350" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+<!-- Card 6: Lexus ES350 -->
+      <div class="car-card reveal" data-cat="sedan">
+        <div class="car-img-wrap">
+          <span class="car-badge">New Arrival</span>
+          <img src="Lexus L class 2.jpeg" alt="Lexus ES350" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">Sedan · Premium</div>
+          <div class="car-name">2023 Lexus ES350</div>
+          <div class="car-specs">3.5L V6 · 8-Speed · 18K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦48,500,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Lexus ES350" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
+<!-- Card 7: Audi R8 -->
+      <div class="car-card reveal" data-cat="sedan">
+        <div class="car-img-wrap">
+          <span class="car-badge">New Arrival</span>
+          <img src="Audi R8.jpg" alt="Lexus ES350" loading="lazy"/>
           <div class="car-overlay"></div>
         </div>
         <div class="car-body">
@@ -186,10 +255,10 @@
         </div>
       </div>
 
-      <!-- Card 5: Land Cruiser -->
+      <!-- Card 8: Land Cruiser -->
       <div class="car-card reveal" data-cat="suv">
         <div class="car-img-wrap">
-          <img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=500&q=70&auto=format" alt="Toyota Land Cruiser 300" loading="lazy"/>
+          <img src="urus mansory.jpeg" alt="Toyota Land Cruiser 300" loading="lazy"/>
           <div class="car-overlay"></div>
         </div>
         <div class="car-body">
@@ -203,11 +272,11 @@
         </div>
       </div>
 
-      <!-- Card 6: Porsche Cayenne -->
+      <!-- Card 9: Porsche Cayenne -->
       <div class="car-card reveal" data-cat="luxury">
         <div class="car-img-wrap">
           <span class="car-badge">Hot Deal</span>
-          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&q=70&auto=format" alt="Porsche Cayenne" loading="lazy"/>
+          <img src="ferrari sf90 stradale.jpg" alt="Porsche Cayenne" loading="lazy"/>
           <div class="car-overlay"></div>
         </div>
         <div class="car-body">
@@ -220,11 +289,59 @@
           </div>
         </div>
       </div>
+      <!-- Card 8: Land Cruiser -->
+      <div class="car-card reveal" data-cat="suv">
+        <div class="car-img-wrap">
+          <img src="Gmc Hummer.jpeg" alt="Toyota Land Cruiser 300" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">SUV · Off-Road</div>
+          <div class="car-name">2022 Land Cruiser 300</div>
+          <div class="car-specs">3.3L Twin-Turbo Diesel · Auto · 22K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦95,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Land Cruiser 300" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div><!-- Card 8: Land Cruiser -->
+      <div class="car-card reveal" data-cat="suv">
+        <div class="car-img-wrap">
+          <img src="ford-f150-lightning.jpg" alt="Toyota Land Cruiser 300" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">SUV · Off-Road</div>
+          <div class="car-name">2022 Land Cruiser 300</div>
+          <div class="car-specs">3.3L Twin-Turbo Diesel · Auto · 22K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦95,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Land Cruiser 300" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div><!-- Card 8: Land Cruiser -->
+      <div class="car-card reveal" data-cat="suv">
+        <div class="car-img-wrap">
+          <img src="tesla-cybertruck-2025-33-exterior-front-angle-scaled.webp" alt="Toyota Land Cruiser 300" loading="lazy"/>
+          <div class="car-overlay"></div>
+        </div>
+        <div class="car-body">
+          <div class="car-category">SUV · Off-Road</div>
+          <div class="car-name">2022 Land Cruiser 300</div>
+          <div class="car-specs">3.3L Twin-Turbo Diesel · Auto · 22K KM</div>
+          <div class="car-footer">
+            <div class="car-price">₦95,000,000</div>
+            <a href="https://wa.me/2348000000000?text=I want to buy the Land Cruiser 300" class="car-btn" target="_blank">Buy This Car</a>
+          </div>
+        </div>
+      </div>
 
     </div>
   </section>
 
-  <!--WHY US-->
+  <!-- ══════════════════════════════
+       WHY US
+  ══════════════════════════════ -->
   <section id="why">
     <div class="why-grid">
       <div class="why-left">
@@ -272,7 +389,9 @@
     </div>
   </section>
 
-  <!--TESTIMONIALS-->
+  <!-- ══════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════ -->
   <section id="testimonials">
     <div class="section-eyebrow reveal" style="justify-content: center;">Client Voices</div>
     <h2 class="section-title reveal" style="text-align: center;">WHAT THEY SAY</h2>
@@ -305,7 +424,9 @@
     </div>
   </section>
 
-  <!--CONTACT-->
+  <!-- ══════════════════════════════
+       CONTACT
+  ══════════════════════════════ -->
   <section id="contact">
     <div class="section-eyebrow reveal">Get In Touch</div>
     <h2 class="section-title reveal">REACH US</h2>
@@ -365,7 +486,9 @@
     </div>
   </section>
 
-  <!--FOOTER-->
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
