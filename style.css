@@ -67,7 +67,7 @@ nav.scrolled {
 .nav-logo span:last-child {
   font-family: var(--font-body);
   font-size: 10px;
-  color: var(--gray);
+  color: var(--white);
   letter-spacing: 6px;
   text-transform: uppercase;
 }
@@ -79,9 +79,9 @@ nav.scrolled {
 }
 
 .nav-links a {
-  color: var(--gray);
+  color: var(--white);
   text-decoration: none;
-  font-size: 12px;
+  font-size: 15px;
   letter-spacing: 2px;
   text-transform: uppercase;
   transition: color 0.3s;
@@ -209,7 +209,7 @@ nav.scrolled {
   inset: 0;
   background:
     linear-gradient(to bottom, rgba(10,10,10,0.2) 0%, rgba(10,10,10,0.6) 60%, rgba(10,10,10,1) 100%),
-    url('audi-rs7-by-abt.jpg') center/cover no-repeat;
+    url('audi-rs7.jpg') center/cover no-repeat;
   transform: scale(1.05);
   transition: transform 8s ease-out;
 }
